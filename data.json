@@ -1,6 +1,6 @@
 {
- "rev": 26,
- "updated": "2026-12-08T10:02:51.843Z",
+ "rev": 27,
+ "updated": "2026-12-08T13:00:16.128Z",
  "dj": {
   "salt": "gdUs4ucjk9EyyU/x4yvt/A==",
   "iv": "oZpxT08LhEs7NBAO",
@@ -181,9 +181,9 @@
      "id": "p24"
     },
     {
-     "label": "Дискотека 2",
+     "label": "выход деда 2",
      "color": "green",
-     "file": "25.mp3",
+     "file": "ny-29-mxepijmze5b8.mp3",
      "id": "p25"
     },
     {
