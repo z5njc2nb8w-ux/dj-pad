@@ -1,6 +1,6 @@
 {
- "rev": 23,
- "updated": "2026-12-08T09:43:40.615Z",
+ "rev": 24,
+ "updated": "2026-12-08T09:49:46.288Z",
  "dj": {
   "salt": "gdUs4ucjk9EyyU/x4yvt/A==",
   "iv": "oZpxT08LhEs7NBAO",
@@ -97,15 +97,15 @@
      "id": "p27"
     },
     {
-     "label": "конкурс",
+     "label": "конкурс Пирожков",
      "color": "white",
-     "file": "19.mp3",
+     "file": "ny-15-mxeioq057bpr.m4a",
      "id": "p19"
     },
     {
-     "label": "Конкурс песня",
+     "label": "Конкурс Big Guy",
      "color": "yellow",
-     "file": "08.mp3",
+     "file": "ny-16-mxeipiwjhquf.mp3",
      "id": "p8"
     },
     {
